@@ -16,7 +16,7 @@ video{position:relative;z-index:1;width:min(100vw,calc(100dvh * 9 / 16));height:
 .playwrap.hide{opacity:0;pointer-events:none}
 .playbtn{width:78px;height:78px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(0,0,0,.45)}
 .playbtn:after{content:"";display:block;width:0;height:0;border-style:solid;border-width:15px 0 15px 25px;border-color:transparent transparent transparent #111;margin-left:6px}
-body.playing .hint{opacity:0}
+
 </style></head>
 <body>
 <div class="stage">
@@ -25,7 +25,7 @@ body.playing .hint{opacity:0}
 </div>
 <div class="top"><span class="badge"><span class="dot"></span>山珍甲鱼炖土鸡 · 烹饪解说</span></div>
 <div class="playwrap" id="pw"><div class="playbtn"></div></div>
-<div class="hint">点击播放 · 建议全屏观看</div>
+
 <script>
 var v=document.getElementById('v'),pw=document.getElementById('pw');
 function go(){v.play();}
